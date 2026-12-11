@@ -14,6 +14,7 @@ import ThemeToggle from "./ThemeToggle";
 import LangSwitcher from "./LangSwitcher";
 import AccountMenu from "./AccountMenu";
 import AdSlot from "./AdSlot";
+import ExtraAd from "./ExtraAd";
 
 const BM_KEY = "j999-bookmarks";
 const SRC_KEY = "j999-hidden-sources";
@@ -244,6 +245,8 @@ export default function Newsstand({ initial, initialCategory = "all", introKey }
             {list.length > shown && (
               <div className="mt-8 flex justify-center"><button className="btn btn-ghost" onClick={() => setShown((n) => n + PAGE)}>{t("loadMore")}</button></div>
             )}
+
+            <ExtraAd network="adcash" className="mt-8" />
           </div>
 
           {/* ───────── Barre latérale ───────── */}
@@ -274,6 +277,7 @@ export default function Newsstand({ initial, initialCategory = "all", introKey }
         </div>
 
         <AdSlot slot="banner" className="mt-10" />
+        <ExtraAd network="adsterra" className="mt-6" />
       </main>
 
       {/* ───────── Panneau de lecture ───────── */}

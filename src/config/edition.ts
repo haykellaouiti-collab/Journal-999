@@ -15,6 +15,10 @@ export const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-
 export const ADS_ENABLED = !IS_PRO_EDITION && process.env.NEXT_PUBLIC_ADS_DISABLED !== "1";
 /** Pubs dans le fil de la page d'accueil : désactivé par défaut (voir README, politique AdSense « contenu répliqué »). */
 export const ADS_IN_FEED = ADS_ENABLED && process.env.NEXT_PUBLIC_ADS_IN_FEED === "1";
+/** Réseaux publicitaires partenaires (chargés seulement après « Accepter » dans le bandeau). */
+export const ADCASH_ZONE = process.env.NEXT_PUBLIC_ADCASH_ZONE || "12548930";
+export const ADSTERRA_NATIVE_KEY = process.env.NEXT_PUBLIC_ADSTERRA_NATIVE_KEY || "2dbcd0fe1b20d638342a4a20fa5454e6";
+export const ADSTERRA_NATIVE_SRC = process.env.NEXT_PUBLIC_ADSTERRA_NATIVE_SRC || `https://bicea.org/21/${ADSTERRA_NATIVE_KEY}`;
 export const AD_SLOTS = {
   banner: process.env.NEXT_PUBLIC_ADSENSE_SLOT_BANNER || "",
   sidebar: process.env.NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR || "",

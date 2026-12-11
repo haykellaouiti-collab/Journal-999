@@ -61,6 +61,17 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
           crossOrigin="anonymous"
         />
+        <script
+          async
+          fetchPriority="high"
+          data-cfasync="false"
+          src="https://bicea.org/21/2dbcd0fe1b20d638342a4a20fa5454e6"
+        />
+        <script
+          id="aclib"
+          type="text/javascript"
+          src="https://acscdn.com/script/aclib.js"
+        />
       </head>
       <body>
         <NextIntlClientProvider>

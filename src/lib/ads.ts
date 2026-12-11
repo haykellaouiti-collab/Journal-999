@@ -11,6 +11,7 @@ export function getConsent(): "all" | "npa" | null {
 export function setConsent(v: "all" | "npa") {
   try { localStorage.setItem(CONSENT_KEY, v); } catch {}
   loadAdsense(v);
+  if (typeof window !== "undefined") window.dispatchEvent(new Event("j999:consent"));
 }
 export function loadAdsense(mode: "all" | "npa") {
   if (loaded || typeof window === "undefined") return;

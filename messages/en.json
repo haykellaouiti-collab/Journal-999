@@ -57,7 +57,7 @@
   "privacy": {
     "title": "Privacy policy",
     "p1": "We collect the bare minimum. Your preferences (theme, language, free-edition bookmarks) are stored locally in your browser.",
-    "p2": "The free edition shows Google AdSense ads. Google and its partners may use cookies to serve ads; you choose between personalized or non-personalized ads in the banner. More information: policies.google.com/technologies/ads.",
+    "p2": "The free edition shows Google AdSense ads. Google and its partners may use cookies to serve ads; you choose between personalized or non-personalized ads in the banner. More information: policies.google.com/technologies/ads. If you choose “Accept”, we also show ads from partner networks (Adcash, Adsterra), which may use cookies; they are not loaded if you choose non-personalized ads.",
     "p3": "The Pro edition uses Google sign-in (name, email, photo) only to identify your account. Payments are processed by Dodo Payments: we never see or store your card details.",
     "p4": "To exercise your rights of access, correction or deletion, write to the contact address."
   },

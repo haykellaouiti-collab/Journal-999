@@ -57,7 +57,7 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "p1": "Nous collectons le minimum de données. Vos préférences (thème, langue, favoris de l'édition gratuite) sont stockées localement dans votre navigateur.",
-    "p2": "L'édition gratuite affiche des annonces Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour diffuser des annonces ; vous choisissez entre annonces personnalisées ou non via la bannière. Plus d'informations : policies.google.com/technologies/ads.",
+    "p2": "L'édition gratuite affiche des annonces Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour diffuser des annonces ; vous choisissez entre annonces personnalisées ou non via la bannière. Plus d'informations : policies.google.com/technologies/ads. Avec « Accepter », nous affichons aussi des annonces de réseaux partenaires (Adcash, Adsterra), qui peuvent utiliser des cookies ; elles ne sont pas chargées si vous choisissez les annonces non personnalisées.",
     "p3": "L'édition Pro utilise la connexion Google (nom, e-mail, photo) uniquement pour identifier votre compte. Les paiements sont traités par Dodo Payments : nous ne voyons ni ne stockons votre carte bancaire.",
     "p4": "Pour exercer vos droits d'accès, de rectification ou de suppression, écrivez-nous à l'adresse de contact."
   },
